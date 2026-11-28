@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "3V3": 36,
+        "GND": 8,
+        "GP4": 6,
+        "GP5": 7
+      },
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "tof",
+      "type": "breakout-functional-symbol",
+      "model": "Adafruit VL53L0X #3317 STEMMA QT",
+      "source": "https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-breakout/pinouts"
+    }
+  ],
+  "connections": [
+    [
+      "pico:3V3",
+      "tof:VIN",
+      "#B82F42",
+      []
+    ],
+    [
+      "pico:GND",
+      "tof:GND",
+      "#242E3F",
+      []
+    ],
+    [
+      "pico:GP4",
+      "tof:SDA",
+      "#315DAB",
+      []
+    ],
+    [
+      "pico:GP5",
+      "tof:SCL",
+      "#176F59",
+      []
+    ]
+  ]
+}

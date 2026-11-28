@@ -1,0 +1,2 @@
+# MicroPython board file: vl53l0x.py (MIT; preserve license header)
+https://raw.githubusercontent.com/kapetan/MicroPython_VL53L0X/1cb1518e44f92c4b4b7942239018b1a8f304063c/vl53l0x.py

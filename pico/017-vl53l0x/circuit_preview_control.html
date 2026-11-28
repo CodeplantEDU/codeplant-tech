@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>빛의 왕복과 거리 읽기</title>
+<style>@font-face{font-family:Pretendard;src:url('/assets/Pretendard-Regular.ttf')}body{margin:0;background:#DFEAFF}.canvas{width:1200px;height:760px}svg{display:block}text{font-family:Pretendard,'Malgun Gothic',sans-serif;fill:#243249}</style></head><body><main class="canvas">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">빛의 왕복과 거리 읽기</title><desc id="desc">센서가 적외선을 보내고 물체에서 반사된 빛을 받습니다. Pico는 센서가 계산한 거리를 I²C로 읽습니다.</desc>
+<rect width="1200" height="760" fill="#DFEAFF"/>
+
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9Z" fill="#315DAB"/></marker></defs>
+<rect x="26" y="30" width="1148" height="698" rx="28" fill="#F7FAFF" stroke="#315DAB" stroke-width="3"/>
+<rect x="83" y="135" width="289" height="269" rx="20" fill="#DFEAFF"/>
+<rect x="829" y="135" width="289" height="269" rx="20" fill="#DFEAFF"/>
+<text x="227" y="278" text-anchor="middle" font-size="45" font-weight="700">센서</text>
+<text x="973" y="278" text-anchor="middle" font-size="45" font-weight="700">물체</text>
+<text x="600" y="186" text-anchor="middle" font-size="43">보낸 적외선</text>
+<text x="600" y="350" text-anchor="middle" font-size="43">돌아온 빛</text>
+<path d="M402 219H789" stroke="#315DAB" stroke-width="6" marker-end="url(#arrow)"/>
+<path d="M799 290H412" stroke="#315DAB" stroke-width="6" marker-end="url(#arrow)"/>
+<path d="M228 426V506" stroke="#315DAB" stroke-width="6" marker-end="url(#arrow)"/>
+<text x="277" y="480" font-size="40">센서가 계산한 거리 · I²C</text>
+<rect x="83" y="536" width="1035" height="123" rx="18" fill="#DFEAFF"/>
+<text x="124" y="611" font-size="41">Pico가 값을 읽어 Shell에 mm로 표시</text>
+</svg></main></body></html>
