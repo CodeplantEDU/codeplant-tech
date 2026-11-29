@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>Pico와 SparkFun HX711의 전원·신호 연결</title>
+<style>@font-face{font-family:Pretendard;src:url('/assets/Pretendard-Regular.ttf')}body{margin:0;background:#DFEAFF}.canvas{width:1200px;height:760px}svg{display:block}text{font-family:Pretendard,'Malgun Gothic',sans-serif;fill:#243249}</style></head>
+<body><main class="canvas">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Pico와 SparkFun HX711의 전원·신호 연결</title><desc id="desc">Pico 3V3 OUT에서 VDD, 외부 5V에서 VCC, GP16에서 DAT, GP19에서 CLK. Pico와 외부 전원의 접지를 HX711의 GND에 함께 연결합니다.</desc>
+<rect width="1200" height="760" fill="#DFEAFF"/>
+<rect x="24" y="28" width="1152" height="702" rx="28" fill="#F7FAFF" stroke="#315DAB" stroke-width="3"/>
+<rect x="70" y="92" width="390" height="542" rx="20" fill="#DFEAFF"/>
+<rect x="790" y="92" width="336" height="542" rx="20" fill="#DFEAFF"/>
+<text x="108" y="155" font-size="42" font-weight="700">Pico · 외부 전원</text>
+<text x="823" y="155" font-size="39" font-weight="700">SEN-13879</text><g data-net="pico:3V3 hx:VDD"><text x="108" y="236" font-size="42">3V3 OUT · 36번</text>
+<path d="M460 222H790" stroke="#B82F42" stroke-width="8"/><circle cx="460" cy="222" r="8" fill="#B82F42"/>
+<circle cx="790" cy="222" r="8" fill="#B82F42"/><text x="823" y="236" font-size="44">VDD</text></g><g data-net="supply:+5V hx:VCC"><text x="108" y="315" font-size="42">외부 +5 V</text>
+<path d="M460 301H790" stroke="#B82F42" stroke-width="8"/><circle cx="460" cy="301" r="8" fill="#B82F42"/>
+<circle cx="790" cy="301" r="8" fill="#B82F42"/><text x="823" y="315" font-size="44">VCC</text></g><g data-net="pico:GP16 hx:DAT"><text x="108" y="394" font-size="42">GP16 · 21번</text>
+<path d="M460 380H790" stroke="#315DAB" stroke-width="8"/><circle cx="460" cy="380" r="8" fill="#315DAB"/>
+<circle cx="790" cy="380" r="8" fill="#315DAB"/><text x="823" y="394" font-size="44">DAT</text></g><g data-net="pico:GP19 hx:CLK"><text x="108" y="473" font-size="42">GP19 · 25번</text>
+<path d="M460 459H790" stroke="#176F59" stroke-width="8"/><circle cx="460" cy="459" r="8" fill="#176F59"/>
+<circle cx="790" cy="459" r="8" fill="#176F59"/><text x="823" y="473" font-size="44">CLK</text></g><g data-net="pico:GND hx:GND"><text x="108" y="552" font-size="42">GND · 23번</text>
+<path d="M460 538H790" stroke="#243249" stroke-width="8"/><circle cx="460" cy="538" r="8" fill="#243249"/>
+<circle cx="790" cy="538" r="8" fill="#243249"/><text x="823" y="552" font-size="44">GND</text></g><g data-net="supply:GND hx:GND"><text x="108" y="617" font-size="42">외부 GND</text>
+<path d="M460 603H650V538" fill="none" stroke="#243249" stroke-width="8"/>
+<circle cx="460" cy="603" r="8" fill="#243249"/><circle cx="650" cy="538" r="10" fill="#243249"/></g>
+<text x="70" y="687" font-size="34">기능 배선도 · Pico의 물리 번호와 HX711의 단자 이름을 확인하세요.</text>
+</svg></main></body></html>

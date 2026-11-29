@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "3V3": 36,
+        "GND": 23,
+        "GP16": 21,
+        "GP19": 25
+      },
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "hx",
+      "type": "breakout-functional-symbol",
+      "model": "SparkFun SEN-13879",
+      "source": "https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/SparkFun_HX711_Load_Cell_v11.pdf"
+    },
+    {
+      "id": "supply",
+      "type": "dc-supply-symbol",
+      "voltage": 5
+    },
+    {
+      "id": "cell",
+      "type": "load-cell-functional-symbol",
+      "model": "SparkFun SEN-14729 TAL220B 5kg",
+      "source": "https://cdn.sparkfun.com/assets/e/5/f/5/6/TAL220B.pdf"
+    }
+  ],
+  "connections": [
+    [
+      "pico:3V3",
+      "hx:VDD",
+      "#B82F42",
+      []
+    ],
+    [
+      "supply:+5V",
+      "hx:VCC",
+      "#B82F42",
+      []
+    ],
+    [
+      "pico:GP16",
+      "hx:DAT",
+      "#315DAB",
+      []
+    ],
+    [
+      "pico:GP19",
+      "hx:CLK",
+      "#176F59",
+      []
+    ],
+    [
+      "pico:GND",
+      "hx:GND",
+      "#243249",
+      []
+    ],
+    [
+      "supply:GND",
+      "hx:GND",
+      "#243249",
+      []
+    ],
+    [
+      "cell:E+",
+      "hx:RED",
+      "#B82F42",
+      []
+    ],
+    [
+      "cell:E-",
+      "hx:BLK",
+      "#243249",
+      []
+    ],
+    [
+      "cell:S+",
+      "hx:GRN",
+      "#176F59",
+      []
+    ],
+    [
+      "cell:S-",
+      "hx:WHT",
+      "#5C6F8A",
+      []
+    ]
+  ]
+}
