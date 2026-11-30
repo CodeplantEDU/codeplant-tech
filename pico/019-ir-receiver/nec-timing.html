@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>표준 NEC의 OUT 파형</title>
+<style>body{margin:0;background:#f6f9ff}svg{display:block}text{font:700 26px "Malgun Gothic",sans-serif;fill:#172949}.small{font-size:20px;fill:#435878}.value{fill:#315DAB}</style></head>
+<body><svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-labelledby="nec-title nec-desc">
+<title id="nec-title">표준 NEC의 0과 1, 수신기의 OUT에서 보이는 신호</title><desc id="nec-desc">두 파형에 같은 시간 눈금을 적용합니다. 두 비트의 LOW 구간은 약 0.56 밀리초이고, 이어지는 HIGH 구간은 0일 때 약 0.56 밀리초, 1일 때 약 1.69 밀리초입니다.</desc>
+<rect width="900" height="438" rx="22" fill="#f6f9ff"/>
+<g stroke="#e0e8fa" stroke-width="2"><path d="M160 65V355 M295 65V355 M430 65V355 M565 65V355 M700 65V355 M835 65V355"/></g>
+<text x="41" y="57">수신기 OUT</text><text x="851" y="57" text-anchor="end" class="small">같은 시간 눈금</text>
+<text x="43" y="132">비트 0</text><text x="43" y="264">비트 1</text>
+<g fill="none" stroke="#315DAB" stroke-width="6" stroke-linejoin="round">
+<path d="M137 114H160V167H295V114H430V167H474"/>
+<path d="M137 246H160V299H295V246H700V299H744"/>
+</g>
+<text class="small" x="179" y="197">LOW</text><text class="small" x="179" y="329">LOW</text>
+<text class="value" x="358" y="100" text-anchor="middle">0.56 ms</text><text class="value" x="495" y="230" text-anchor="middle">1.69 ms</text>
+<g stroke="#334969" stroke-width="2"><path d="M160 355H835 M160 355v9 M295 355v9 M430 355v9 M565 355v9 M700 355v9 M835 355v9"/></g>
+<g class="small" text-anchor="middle"><text x="160" y="390">0</text><text x="295" y="390">0.56</text><text x="430" y="390">1.13</text><text x="565" y="390">1.69</text><text x="700" y="390">2.25</text><text x="835" y="390">2.81</text></g>
+<text class="small" x="833" y="421" text-anchor="end">시간(ms)</text>
+</svg></body></html>

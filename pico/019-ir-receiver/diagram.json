@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "executableSimulation": false,
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {"3V3(OUT)": 36, "GND": 23, "GP16": 21},
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "ir",
+      "type": "receiver-functional-symbol",
+      "model": "Vishay TSOP38238",
+      "orientation": "lens facing viewer, leads down; left to right",
+      "physicalPins": {"OUT": 1, "GND": 2, "VS": 3},
+      "source": "https://www.vishay.com/docs/82491/tsop382.pdf"
+    }
+  ],
+  "connections": [
+    ["pico:3V3(OUT)", "ir:VS", "#B82F42", []],
+    ["pico:GND", "ir:GND", "#243249", []],
+    ["ir:OUT", "pico:GP16", "#94710F", []]
+  ]
+}

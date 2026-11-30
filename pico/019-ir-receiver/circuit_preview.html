@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raspberry Pi Pico와 TSOP38238 배선</title>
+<style>body{margin:0;background:#f6f9ff}.sheet{overflow-x:auto}.canvas{display:block;width:900px;height:704px}text{font-family:"Malgun Gothic",sans-serif;font-weight:700;fill:#172949}.small{font-size:19px}.subtle{fill:#435878}.label{font-size:25px}</style>
+</head>
+<body><div class="sheet">
+<svg class="canvas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 704" role="img" aria-labelledby="ir-title ir-desc">
+<title id="ir-title">Pico와 TSOP38238 배선</title>
+<desc id="ir-desc">Pico 21번 GP16은 수신기 1번 OUT, 23번 GND는 수신기 2번 GND, 36번 3V3 출력은 수신기 3번 VS에 연결합니다. 수신기 렌즈가 보이고 다리가 아래일 때 왼쪽부터 OUT, GND, VS입니다.</desc>
+<rect width="900" height="704" rx="28" fill="#f6f9ff"/>
+<rect x="28" y="30" width="405" height="284" rx="20" fill="#fff" stroke="#ccdafa" stroke-width="2"/>
+<rect x="454" y="30" width="418" height="284" rx="20" fill="#fff" stroke="#ccdafa" stroke-width="2"/>
+<text x="52" y="76" font-size="28">Raspberry Pi Pico</text>
+<text x="477" y="76" font-size="28">TSOP38238</text>
+<text x="477" y="108" class="small subtle">렌즈 정면 · 다리가 아래</text>
+<g id="pico-header">
+  <rect x="99" y="114" width="90" height="175" rx="9" fill="#23745a"/>
+  <rect x="127" y="102" width="34" height="27" rx="4" fill="#adb9c9" stroke="#64748b"/>
+  <rect x="131" y="178" width="27" height="27" rx="3" fill="#182639"/>
+  <rect x="133" y="141" width="16" height="13" rx="2" fill="#dde8f1"/>
+  <g fill="#e8c05f">
+    <circle data-pin="1" cx="110" cy="124" r="2.6"/><circle data-pin="40" cx="177" cy="124" r="2.6"/>
+    <circle data-pin="2" cx="110" cy="132" r="2.6"/><circle data-pin="39" cx="177" cy="132" r="2.6"/>
+    <circle data-pin="3" cx="110" cy="140" r="2.6"/><circle data-pin="38" cx="177" cy="140" r="2.6"/>
+    <circle data-pin="4" cx="110" cy="148" r="2.6"/><circle data-pin="37" cx="177" cy="148" r="2.6"/>
+    <circle data-pin="5" cx="110" cy="156" r="2.6"/><circle data-pin="36" cx="177" cy="156" r="2.6"/>
+    <circle data-pin="6" cx="110" cy="164" r="2.6"/><circle data-pin="35" cx="177" cy="164" r="2.6"/>
+    <circle data-pin="7" cx="110" cy="172" r="2.6"/><circle data-pin="34" cx="177" cy="172" r="2.6"/>
+    <circle data-pin="8" cx="110" cy="180" r="2.6"/><circle data-pin="33" cx="177" cy="180" r="2.6"/>
+    <circle data-pin="9" cx="110" cy="188" r="2.6"/><circle data-pin="32" cx="177" cy="188" r="2.6"/>
+    <circle data-pin="10" cx="110" cy="196" r="2.6"/><circle data-pin="31" cx="177" cy="196" r="2.6"/>
+    <circle data-pin="11" cx="110" cy="204" r="2.6"/><circle data-pin="30" cx="177" cy="204" r="2.6"/>
+    <circle data-pin="12" cx="110" cy="212" r="2.6"/><circle data-pin="29" cx="177" cy="212" r="2.6"/>
+    <circle data-pin="13" cx="110" cy="220" r="2.6"/><circle data-pin="28" cx="177" cy="220" r="2.6"/>
+    <circle data-pin="14" cx="110" cy="228" r="2.6"/><circle data-pin="27" cx="177" cy="228" r="2.6"/>
+    <circle data-pin="15" cx="110" cy="236" r="2.6"/><circle data-pin="26" cx="177" cy="236" r="2.6"/>
+    <circle data-pin="16" cx="110" cy="244" r="2.6"/><circle data-pin="25" cx="177" cy="244" r="2.6"/>
+    <circle data-pin="17" cx="110" cy="252" r="2.6"/><circle data-pin="24" cx="177" cy="252" r="2.6"/>
+    <circle data-pin="18" cx="110" cy="260" r="2.6"/><circle data-pin="23" cx="177" cy="260" r="2.6"/>
+    <circle data-pin="19" cx="110" cy="268" r="2.6"/><circle data-pin="22" cx="177" cy="268" r="2.6"/>
+    <circle data-pin="20" cx="110" cy="276" r="2.6"/><circle data-pin="21" cx="177" cy="276" r="2.6"/>
+  </g>
+  <path d="M177 156H264 M177 260H229V239H264 M177 276H264" fill="none" stroke="#546985" stroke-width="2.5"/>
+  <circle data-emphasis="36" cx="177" cy="156" r="4" fill="#fff" stroke="#B82F42" stroke-width="2.8"/>
+  <circle data-emphasis="23" cx="177" cy="260" r="4" fill="#fff" stroke="#243249" stroke-width="2.8"/>
+  <circle data-emphasis="21" cx="177" cy="276" r="4" fill="#fff" stroke="#94710F" stroke-width="2.8"/>
+  <text x="175" y="111" class="small subtle">USB 단자</text>
+  <text x="273" y="165" font-size="28" style="fill:#9b2436">36번</text>
+  <text x="273" y="248" font-size="28">23번</text>
+  <text x="273" y="285" font-size="28" style="fill:#66500c">21번</text>
+</g>
+<path d="M552 184v62 M655 184v62 M758 184v62" stroke="#77859b" stroke-width="7"/>
+<path d="M527 190v-26a24 24 0 0 1 24-24h208a24 24 0 0 1 24 24v26z" fill="#27344a"/>
+<circle cx="655" cy="167" r="22" fill="#101c2d" stroke="#55648a" stroke-width="4"/>
+<g font-size="25" text-anchor="middle"><text x="552" y="277">1 OUT</text><text x="655" y="277">2 GND</text><text x="758" y="277">3 VS</text></g>
+<text x="45" y="356" class="small subtle">PICO 핀</text><text x="856" y="356" text-anchor="end" class="small subtle">수신기 다리</text>
+<rect x="30" y="378" width="840" height="68" rx="18" fill="#fff" stroke="#d6e1fb" stroke-width="2"/>
+<path d="M276 412H624" stroke="#94710F" stroke-width="6"/>
+<circle cx="276" cy="412" r="9" fill="#fff" stroke="#94710F" stroke-width="5"/><circle cx="624" cy="412" r="9" fill="#fff" stroke="#94710F" stroke-width="5"/>
+<rect x="380" y="393" width="140" height="38" rx="19" fill="#fff" stroke="#94710F" stroke-width="2"/>
+<text x="450" y="420" text-anchor="middle" class="small">신호</text>
+<text x="57" y="421" class="label">GP16 · 21번</text><text x="848" y="421" text-anchor="end" class="label">1 OUT</text>
+<rect x="30" y="470" width="840" height="68" rx="18" fill="#fff" stroke="#d6e1fb" stroke-width="2"/>
+<path d="M276 504H624" stroke="#243249" stroke-width="6"/>
+<circle cx="276" cy="504" r="9" fill="#fff" stroke="#243249" stroke-width="5"/><circle cx="624" cy="504" r="9" fill="#fff" stroke="#243249" stroke-width="5"/>
+<rect x="380" y="485" width="140" height="38" rx="19" fill="#fff" stroke="#243249" stroke-width="2"/>
+<text x="450" y="512" text-anchor="middle" class="small">공통 접지</text>
+<text x="57" y="513" class="label">GND · 23번</text><text x="848" y="513" text-anchor="end" class="label">2 GND</text>
+<rect x="30" y="562" width="840" height="68" rx="18" fill="#fff" stroke="#d6e1fb" stroke-width="2"/>
+<path d="M276 596H624" stroke="#B82F42" stroke-width="6"/>
+<circle cx="276" cy="596" r="9" fill="#fff" stroke="#B82F42" stroke-width="5"/><circle cx="624" cy="596" r="9" fill="#fff" stroke="#B82F42" stroke-width="5"/>
+<rect x="380" y="577" width="140" height="38" rx="19" fill="#fff" stroke="#B82F42" stroke-width="2"/>
+<text x="450" y="604" text-anchor="middle" class="small">3.3 V 전원</text>
+<text x="57" y="605" class="label">3V3(OUT) · 36번</text><text x="848" y="605" text-anchor="end" class="label">3 VS</text>
+<text x="43" y="671" class="small subtle">USB를 뺀 상태에서 배선 · USB 전원 하나만 사용</text>
+</svg>
+</div></body></html>
