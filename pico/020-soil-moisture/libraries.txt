@@ -1,0 +1,1 @@
+MicroPython 표준 모듈 machine, time. 추가 라이브러리 없음.

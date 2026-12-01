@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "executableSimulation": false,
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "3V3(OUT)": 36,
+        "AGND": 33,
+        "GP26": 31
+      },
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "soil",
+      "type": "sensor-functional-symbol",
+      "model": "DFRobot SEN0193",
+      "connector": "PH2.0-3P; use labeled cable leads",
+      "cableColors": {
+        "VCC": "red",
+        "GND": "black",
+        "Signal": "yellow"
+      },
+      "source": "https://wiki.dfrobot.com/sen0193/docs/18037"
+    }
+  ],
+  "connections": [
+    [
+      "pico:3V3(OUT)",
+      "soil:VCC",
+      "#B82F42",
+      []
+    ],
+    [
+      "pico:AGND",
+      "soil:GND",
+      "#293953",
+      []
+    ],
+    [
+      "soil:Signal",
+      "pico:GP26",
+      "#946611",
+      []
+    ]
+  ]
+}
