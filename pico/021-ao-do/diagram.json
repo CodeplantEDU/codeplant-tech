@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "executableSimulation": false,
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "3V3(OUT)": 36,
+        "AGND": 33,
+        "GP26": 31,
+        "GP16": 21
+      },
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "ldr",
+      "type": "sensor-functional-symbol",
+      "model": "SunFounder ST0250",
+      "pins": [
+        "VCC",
+        "GND",
+        "AO",
+        "DO"
+      ],
+      "source": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6649/ST0250%20datasheet.pdf"
+    }
+  ],
+  "connections": [
+    [
+      "pico:3V3(OUT)",
+      "ldr:VCC",
+      "#B82F42",
+      []
+    ],
+    [
+      "pico:AGND",
+      "ldr:GND",
+      "#24344C",
+      []
+    ],
+    [
+      "ldr:AO",
+      "pico:GP26",
+      "#8A5A05",
+      []
+    ],
+    [
+      "ldr:DO",
+      "pico:GP16",
+      "#315DAB",
+      []
+    ]
+  ]
+}

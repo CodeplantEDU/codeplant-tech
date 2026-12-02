@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pico와 ST0250 배선</title>
+<style>
+body{margin:0}
+.canvas{display:block;width:922px;height:610px}
+text{font-family:"Malgun Gothic",sans-serif;font-weight:700;fill:#182B49}
+</style>
+</head>
+<body>
+<svg class="canvas" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 610" role="img" aria-labelledby="wiring-title wiring-desc">
+<title id="wiring-title">Pico와 ST0250 배선</title>
+<desc id="wiring-desc">USB 단자가 위일 때 Pico 오른쪽의 36, 33, 31, 21번을 각각 VCC, GND, AO, DO에 연결합니다.</desc>
+<rect width="922" height="610" fill="#f6f9ff"/>
+<text x="37" y="51" font-size="35">Raspberry Pi Pico</text>
+<rect x="96" y="80" width="163" height="492" rx="19" fill="#24735c"/>
+<rect x="154" y="72" width="47" height="38" rx="5" fill="#c7d1dd" stroke="#627590" stroke-width="3"/>
+<rect x="159" y="380" width="44" height="44" rx="4" fill="#182739"/>
+<text x="278" y="114" font-size="24">USB 단자 ↑</text>
+<g fill="#f0c86e"><circle cx="119" cy="105" r="5"/><circle data-pin="40" cx="237" cy="105" r="5"/>
+<circle cx="119" cy="128" r="5"/><circle data-pin="39" cx="237" cy="128" r="5"/>
+<circle cx="119" cy="151" r="5"/><circle data-pin="38" cx="237" cy="151" r="5"/>
+<circle cx="119" cy="174" r="5"/><circle data-pin="37" cx="237" cy="174" r="5"/>
+<circle cx="119" cy="197" r="5"/><circle data-pin="36" cx="237" cy="197" r="5"/>
+<circle cx="119" cy="220" r="5"/><circle data-pin="35" cx="237" cy="220" r="5"/>
+<circle cx="119" cy="243" r="5"/><circle data-pin="34" cx="237" cy="243" r="5"/>
+<circle cx="119" cy="266" r="5"/><circle data-pin="33" cx="237" cy="266" r="5"/>
+<circle cx="119" cy="289" r="5"/><circle data-pin="32" cx="237" cy="289" r="5"/>
+<circle cx="119" cy="312" r="5"/><circle data-pin="31" cx="237" cy="312" r="5"/>
+<circle cx="119" cy="335" r="5"/><circle data-pin="30" cx="237" cy="335" r="5"/>
+<circle cx="119" cy="358" r="5"/><circle data-pin="29" cx="237" cy="358" r="5"/>
+<circle cx="119" cy="381" r="5"/><circle data-pin="28" cx="237" cy="381" r="5"/>
+<circle cx="119" cy="404" r="5"/><circle data-pin="27" cx="237" cy="404" r="5"/>
+<circle cx="119" cy="427" r="5"/><circle data-pin="26" cx="237" cy="427" r="5"/>
+<circle cx="119" cy="450" r="5"/><circle data-pin="25" cx="237" cy="450" r="5"/>
+<circle cx="119" cy="473" r="5"/><circle data-pin="24" cx="237" cy="473" r="5"/>
+<circle cx="119" cy="496" r="5"/><circle data-pin="23" cx="237" cy="496" r="5"/>
+<circle cx="119" cy="519" r="5"/><circle data-pin="22" cx="237" cy="519" r="5"/>
+<circle cx="119" cy="542" r="5"/><circle data-pin="21" cx="237" cy="542" r="5"/></g>
+<rect x="651" y="143" width="244" height="453" rx="18" fill="#fff" stroke="#beceeb" stroke-width="2"/>
+<text x="664" y="57" font-size="34">ST0250</text>
+<text x="664" y="103" font-size="25">단자 이름 기준</text>
+<g data-terminal="VCC" data-physical-pin="36">
+<path d="M237 197 H680" stroke="#B82F42" stroke-width="5" fill="none"/>
+<circle cx="237" cy="197" r="9" fill="#B82F42" stroke="#fff" stroke-width="2"/>
+<circle cx="680" cy="197" r="9" fill="#B82F42" stroke="#fff" stroke-width="2"/>
+<text x="282" y="185" font-size="30">36 · 3V3(OUT)</text>
+<text x="708" y="205" font-size="28">VCC</text>
+</g>
+<g data-terminal="GND" data-physical-pin="33">
+<path d="M237 266 H680" stroke="#24344C" stroke-width="5" fill="none"/>
+<circle cx="237" cy="266" r="9" fill="#24344C" stroke="#fff" stroke-width="2"/>
+<circle cx="680" cy="266" r="9" fill="#24344C" stroke="#fff" stroke-width="2"/>
+<text x="282" y="254" font-size="30">33 · AGND</text>
+<text x="708" y="274" font-size="28">GND</text>
+</g>
+<g data-terminal="AO" data-physical-pin="31">
+<path d="M237 312 H680" stroke="#8A5A05" stroke-width="5" fill="none"/>
+<circle cx="237" cy="312" r="9" fill="#8A5A05" stroke="#fff" stroke-width="2"/>
+<circle cx="680" cy="312" r="9" fill="#8A5A05" stroke="#fff" stroke-width="2"/>
+<text x="282" y="300" font-size="30">31 · GP26</text>
+<text x="708" y="320" font-size="28">AO (A0)</text>
+</g>
+<g data-terminal="DO" data-physical-pin="21">
+<path d="M237 542 H680" stroke="#315DAB" stroke-width="5" fill="none"/>
+<circle cx="237" cy="542" r="9" fill="#315DAB" stroke="#fff" stroke-width="2"/>
+<circle cx="680" cy="542" r="9" fill="#315DAB" stroke="#fff" stroke-width="2"/>
+<text x="282" y="530" font-size="30">21 · GP16</text>
+<text x="708" y="550" font-size="28">DO (D0)</text>
+</g>
+<text x="280" y="413" font-size="25">3.3 V 전원 · 공통 GND</text>
+<text x="280" y="453" font-size="24">VBUS(5 V) 사용 금지</text>
+</svg>
+</body>
+</html>

@@ -1,0 +1,1 @@
+MicroPython built-ins: machine.ADC, machine.Pin, time.sleep_ms
