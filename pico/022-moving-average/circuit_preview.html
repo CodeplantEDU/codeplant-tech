@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pico와 가변저항 배선</title><style>html,body{margin:0;background:#DFEAFF} .canvas{display:block;width:min(100%,1120px);height:auto;margin:auto} text{font-family:'Malgun Gothic','Segoe UI',sans-serif;fill:#182B49} .label{font-size:30px;font-weight:700} .sub{font-size:26px} .small{font-size:24px} .mono{font-family:Consolas,monospace}</style>
+<body><svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="circuit_preview-title circuit_preview-desc">
+<title id="circuit_preview-title">Pico와 가변저항 배선</title>
+<desc id="circuit_preview-desc">Pico의 36번 3V3 출력은 가변저항 3번에, 33번 AGND는 가변저항 1번에, 31번 GP26은 가변저항 2번 와이퍼에 연결됩니다.</desc>
+<rect x="1" y="1" width="1118" height="588" rx="22" fill="#fff" stroke="#B8C7DF" stroke-width="2"/>
+<rect x="36" y="36" width="484" height="496" rx="14" fill="#F0F5FF" stroke="#9DADCA" stroke-width="2"/>
+<rect x="766" y="36" width="318" height="496" rx="14" fill="#F8FAFD" stroke="#9DADCA" stroke-width="2"/>
+<text x="68" y="92" class="label">Raspberry Pi Pico</text>
+<text x="68" y="132" class="sub">부품 면 · USB 단자 위쪽</text>
+<text x="798" y="92" class="label mono">Bourns 3386P</text>
+<text x="798" y="132" class="sub">10 kΩ 가변저항</text>
+<rect x="76" y="180" width="113" height="301" rx="12" fill="#DCEADB" stroke="#486A54" stroke-width="3"/>
+<rect x="105" y="163" width="55" height="27" rx="4" fill="#8B9AA8"/>
+<rect x="111" y="225" width="44" height="43" rx="4" fill="#486A54"/>
+<circle cx="84" cy="198" r="4.4" fill="#647B6D"/><circle cx="181" cy="198" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="212" r="4.4" fill="#647B6D"/><circle cx="181" cy="212" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="226" r="4.4" fill="#647B6D"/><circle cx="181" cy="226" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="240" r="4.4" fill="#647B6D"/><circle cx="181" cy="240" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="254" r="4.4" fill="#647B6D"/><circle cx="181" cy="254" r="7" fill="#B73343"/>
+<circle cx="84" cy="268" r="4.4" fill="#647B6D"/><circle cx="181" cy="268" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="282" r="4.4" fill="#647B6D"/><circle cx="181" cy="282" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="296" r="4.4" fill="#647B6D"/><circle cx="181" cy="296" r="7" fill="#24344C"/>
+<circle cx="84" cy="310" r="4.4" fill="#647B6D"/><circle cx="181" cy="310" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="324" r="4.4" fill="#647B6D"/><circle cx="181" cy="324" r="7" fill="#315DAB"/>
+<circle cx="84" cy="338" r="4.4" fill="#647B6D"/><circle cx="181" cy="338" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="352" r="4.4" fill="#647B6D"/><circle cx="181" cy="352" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="366" r="4.4" fill="#647B6D"/><circle cx="181" cy="366" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="380" r="4.4" fill="#647B6D"/><circle cx="181" cy="380" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="394" r="4.4" fill="#647B6D"/><circle cx="181" cy="394" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="408" r="4.4" fill="#647B6D"/><circle cx="181" cy="408" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="422" r="4.4" fill="#647B6D"/><circle cx="181" cy="422" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="436" r="4.4" fill="#647B6D"/><circle cx="181" cy="436" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="450" r="4.4" fill="#647B6D"/><circle cx="181" cy="450" r="4.4" fill="#647B6D"/>
+<circle cx="84" cy="464" r="4.4" fill="#647B6D"/><circle cx="181" cy="464" r="4.4" fill="#647B6D"/>
+<path d="M520 226H766" stroke="#B73343" stroke-width="8" fill="none"/>
+<circle cx="520" cy="226" r="10" fill="#B73343"/><circle cx="766" cy="226" r="10" fill="#B73343"/>
+<text x="220" y="236" class="label mono">36 · 3V3(OUT)</text>
+<text x="798" y="236" class="label">3 · 저항 끝</text>
+<path d="M520 320H766" stroke="#24344C" stroke-width="8" fill="none"/>
+<circle cx="520" cy="320" r="10" fill="#24344C"/><circle cx="766" cy="320" r="10" fill="#24344C"/>
+<text x="220" y="330" class="label mono">33 · AGND</text>
+<text x="798" y="330" class="label">1 · 저항 끝</text>
+<path d="M520 414H766" stroke="#315DAB" stroke-width="8" fill="none"/>
+<circle cx="520" cy="414" r="10" fill="#315DAB"/><circle cx="766" cy="414" r="10" fill="#315DAB"/>
+<text x="220" y="424" class="label mono">31 · GP26 / ADC0</text>
+<text x="798" y="424" class="label">2 · 와이퍼</text>
+</svg></body></html>

@@ -1,0 +1,2 @@
+MicroPython built-ins: machine (ADC, Pin), time (sleep_ms).
+No additional library is required.

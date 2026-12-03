@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>작은 흔들림과 이동평균</title>
+<style>html,body{margin:0;background:#DFEAFF} .canvas{display:block;width:min(100%,1120px);height:auto;margin:auto} text{font-family:'Malgun Gothic','Segoe UI',sans-serif;fill:#182B49} .label{font-size:34px;font-weight:700} .small{font-size:28px} .mono{font-family:Consolas,monospace}</style>
+<body><svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="jitter-plot-title jitter-plot-desc">
+<title id="jitter-plot-title">작은 흔들림과 이동평균</title>
+<desc id="jitter-plot-desc">합성 ADC 값 24개의 변동 폭을 4개 및 8개 이동평균과 함께 그린 그래프입니다. 비교를 위해 세로축은 0에서 시작하지 않습니다.</desc>
+<rect x="1" y="1" width="1118" height="588" rx="22" fill="#fff" stroke="#B8C7DF" stroke-width="2"/>
+<text x="137" y="58" class="label">ADC 값 · 합성 예시</text>
+<text x="1032" y="58" text-anchor="end" class="small">세로축 확대</text>
+<line x1="137" x2="1025" y1="402" y2="402" stroke="#C6D2E6" stroke-width="2"/><text x="124" y="410" text-anchor="end" class="small mono">9,800</text>
+<line x1="137" x2="1025" y1="334" y2="334" stroke="#C6D2E6" stroke-width="2"/><text x="124" y="342" text-anchor="end" class="small mono">9,900</text>
+<line x1="137" x2="1025" y1="266" y2="266" stroke="#C6D2E6" stroke-width="2"/><text x="124" y="274" text-anchor="end" class="small mono">10,000</text>
+<line x1="137" x2="1025" y1="198" y2="198" stroke="#C6D2E6" stroke-width="2"/><text x="124" y="206" text-anchor="end" class="small mono">10,100</text>
+<line x1="137" x2="1025" y1="130" y2="130" stroke="#C6D2E6" stroke-width="2"/><text x="124" y="138" text-anchor="end" class="small mono">10,200</text>
+<polyline fill="none" stroke="#52637B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 10" points="137,266 176,130 214,402 253,198 291,334 330,212 369,130 407,348 446,293 484,144 523,266 562,388 600,232 639,130 678,327 716,341 755,334 793,218 832,246 871,157 909,402 948,259 986,225 1025,184"/>
+<polyline fill="none" stroke="#315DAB" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" points="137,266 176,198 214,266 253,249 291,266 330,286 369,218 407,256 446,246 484,229 523,263 562,273 600,258 639,254 678,269 716,258 755,283 793,305 832,285 871,239 909,256 948,266 986,261 1025,268"/>
+<polyline fill="none" stroke="#9C4D17" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="17 9" points="137,266 176,198 214,266 253,249 291,266 330,257 369,239 407,252 446,256 484,258 523,241 562,265 600,252 639,242 678,266 716,265 755,271 793,280 832,278 871,248 909,269 948,286 986,273 1025,254"/>
+<text x="137" y="469" text-anchor="middle" class="small mono">1</text>
+<text x="407" y="469" text-anchor="middle" class="small mono">8</text>
+<text x="716" y="469" text-anchor="middle" class="small mono">16</text>
+<text x="1025" y="469" text-anchor="middle" class="small mono">24</text>
+<text x="1025" y="503" text-anchor="end" class="small">표본 번호 →</text>
+<line x1="105" x2="171" y1="548" y2="548" stroke="#52637B" stroke-width="7" stroke-linecap="round" stroke-dasharray="4 10"/><text x="188" y="558" class="label">원시값</text>
+<line x1="405" x2="471" y1="548" y2="548" stroke="#315DAB" stroke-width="7" stroke-linecap="round"/><text x="488" y="558" class="label">4개 평균</text>
+<line x1="705" x2="771" y1="548" y2="548" stroke="#9C4D17" stroke-width="7" stroke-linecap="round" stroke-dasharray="17 9"/><text x="788" y="558" class="label">8개 평균</text>
+</svg></body></html>

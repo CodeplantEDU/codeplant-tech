@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "executableSimulation": false,
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "3V3(OUT)": 36,
+        "AGND": 33,
+        "GP26": 31
+      },
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "pot",
+      "type": "potentiometer-functional-symbol",
+      "model": "Bourns 3386P-1-103LF",
+      "resistanceOhm": 10000,
+      "pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "wiper": "2",
+      "source": "https://bourns.com/docs/product-datasheets/3386.pdf"
+    }
+  ],
+  "connections": [
+    [
+      "pico:3V3(OUT)",
+      "pot:3",
+      "#B73343",
+      []
+    ],
+    [
+      "pico:AGND",
+      "pot:1",
+      "#24344C",
+      []
+    ],
+    [
+      "pot:2",
+      "pico:GP26",
+      "#315DAB",
+      []
+    ]
+  ]
+}
