@@ -1,12 +1,12 @@
 펄스 폭으로 위치를 명령하는 서보모터 · Raspberry Pi Pico MicroPython
 
-GP18(물리 24번)의 펄스를 SN74AHCT125N 버퍼를 거쳐 SG90 Digital 위치 제어형에 보냅니다. Pico는 USB로, 서보와 버퍼는 외부 정전압 5V로 공급하고 GND를 공유하세요. 외부 +5V를 Pico에 연결하지 마세요. 배선할 때 양쪽 전원을 분리하고 서보 팔이 움직일 공간을 비우세요.
+Pico의 GP18(물리 24번)을 서보 SIG에 바로 연결합니다. 3.3V PWM 입력과 50Hz, 1400~1600µs 펄스를 지원하는 위치 제어형 서보를 쓰세요.
 
-50 Hz에서 1500 µs로 시작해 팔 위치를 살펴보세요. 이상이 없으면 1400 µs와 1600 µs도 비교해 보세요. 실제 위치는 제품과 팔의 장착 방향에 따라 달라집니다.
+Pico는 USB로, 서보 VCC는 정격에 맞는 별도 DC 전원 +로 연결합니다. 서보 GND, 외부 전원 −, Pico GND(물리 23번)를 한데 연결하세요. 배선할 때는 두 전원을 모두 분리하세요.
 
-전체 코드와 연결 방법은 아래 GitHub 주소에서 확인하세요.
+혼에 부하를 달지 않고 COMPARE = False로 1500µs부터 시작하세요. 이상이 없으면 COMPARE = True로 바꿔 1400µs와 1600µs에서 위치를 비교해 보세요.
+
+전체 코드와 배선도
 https://github.com/CodeplantEDU/codeplant-tech/tree/main/pico/005-servo-motor
 
-사진: MicroPython 공식 Pico 보드 페이지, TowerPro SG90 Digital 제품 페이지. 표시 크기 조절. 별도 재사용 허가 표기는 확인되지 않았으며 원권리자 조건이 적용됩니다. 서보 도형: Wokwi(MIT).
-
-#코드플랜트 #CODEPLANT #라즈베리파이피코 #MicroPython #서보모터 #SG90 #PWM
+#코드플랜트 #CODEPLANT #라즈베리파이피코 #MicroPython #서보모터 #PWM

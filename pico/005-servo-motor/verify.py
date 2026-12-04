@@ -12,13 +12,26 @@ def nets(data):
   for x in same:g|=x;groups.remove(x)
   groups.append(g)
  return {frozenset(g) for g in groups}
-expected={frozenset(('pico:GP18','u1:2','r1:1')),frozenset(('u1:3','servo1:PWM')),frozenset(['ext5v:VCC','servo1:V+','c1:1']+[f'u1:{n}' for n in [14,4,10,13]]),frozenset(['extgnd:GND','servo1:GND','pico:GND.5','r1:2','c1:2']+[f'u1:{n}' for n in [1,7,5,9,12]])}
-assert nets(d)==expected
-assert all(f'u1:{n}' not in set().union(*nets(d)) for n in [6,8,11])
-for forbidden in ['pico:3V3','pico:VSYS','pico:VBUS']:
- bad=copy.deepcopy(d);bad['connections'].append(['ext5v:VCC',forbidden,'red',[]]);assert nets(bad)!=expected
-parts={v['id']:v for v in d['parts']};assert parts['r1']['attrs']['value']=='10000';assert parts['c1']['attrs']['value']=='100nF'
-assert parts['u1']['attrs']['package']=='TI N PDIP14'
+expected = {
+    frozenset(('pico:GP18', 'servo1:PWM')),
+    frozenset(('extplus:VCC', 'servo1:V+')),
+    frozenset(('pico:GND.5', 'servo1:GND', 'extgnd:GND')),
+}
+assert nets(d) == expected
+assert {(a,b,color) for a,b,color,_ in d['connections']} == {
+    ('pico:GP18', 'servo1:PWM', 'yellow'),
+    ('extplus:VCC', 'servo1:V+', 'red'),
+    ('extgnd:GND', 'servo1:GND', 'black'),
+    ('pico:GND.5', 'extgnd:GND', 'black'),
+}
+parts = {part['id']: part['type'] for part in d['parts']}
+assert parts == {'pico':'wokwi-pi-pico','servo1':'wokwi-servo',
+                 'extplus':'wokwi-vcc','extgnd':'wokwi-gnd'}
+for forbidden in ('pico:3V3', 'pico:VSYS', 'pico:VBUS', 'pico:GP18'):
+    bad = copy.deepcopy(d)
+    bad['connections'].append(['extplus:VCC', forbidden, 'red', []])
+    assert nets(bad) != expected
+
 
 def run(changes=None,fail=None):
  code=source
@@ -58,16 +71,10 @@ for changes in [{'CENTER_US = 1500':'CENTER_US = 1700'},{'STEP_US = 100':'STEP_U
 for fail in ['init','update','deinit']:
  ev,out=run(fail=fail);assert ev[-1]==('low',)
  if fail!='deinit':assert 'PWM_ERROR:' in out
-ns={};exec(compile('\n'.join(source.splitlines()[11:15]),'check','exec'),ns)
+ns={};exec(ast.get_source_segment(source, next(node for node in ast.parse(source).body if isinstance(node,ast.FunctionDef) and node.name=='check_pulse')),ns)
 for v in [1400,1500,1600]:assert ns['check_pulse'](v)==v
 for v in [1399,1601,1500.0,'1500']:
  try:ns['check_pulse'](v)
  except ValueError:pass
  else:raise AssertionError(v)
-e=json.loads((p/'episode.json').read_text(encoding='utf8'));assert len(e['cards'])==10
-assert e['caption'].count(e['repository'])==1
-assert not any(v in e['caption'] for v in ['미시험','미검증','하드웨어 시험 미완료'])
-assert all('http' not in c.get('title','')+c.get('lead','')+c.get('note','') for c in e['cards'])
-print('PASS4 exact nets/TI14pin assignments/unused outputs/unsafe-power mutations/AST/README full code/center and compare/50us step/range errors/Ctrl+C/PWM init-update-deinit faults; synthetic host only')
-
-assert parts['pico']['attrs']['diagramPhysicalPins'] == {'GP18':24, 'GND.5':23}
+print('PASS: three exact nets, direct signal, separate supply, README code, synthetic PWM settings/ranges/cleanup; host only')

@@ -1,3 +1,8 @@
+"""GP18 -> SIG; power the servo separately and share GND.
+
+Use a positional servo rated for 3.3 V PWM input, 50 Hz and 1400-1600 us.
+Start unloaded at 1500 us with COMPARE = False.
+"""
 from machine import Pin, PWM
 from time import sleep_ms
 
