@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pico와 10 kΩ 가변저항 배선</title>
+<style>
+body { margin:0; background:#DFEAFF; }
+.canvas { display:block; width:min(100%,960px); height:auto; margin:auto; }
+text { font-family:"Malgun Gothic",sans-serif; fill:#182B49; }
+</style>
+</head><body>
+<svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="960" height="654" viewBox="0 0 960 654" role="img" aria-labelledby="circuit_preview-title circuit_preview-desc">
+<title id="circuit_preview-title">Pico와 10 kΩ 가변저항 배선</title>
+<desc id="circuit_preview-desc">Pico 오른쪽 헤더에서 36번은 가변저항 3번, 33번은 1번, 31번은 2번 와이퍼에 연결합니다.</desc>
+<rect width="960" height="654" rx="28" fill="#F5F8FF"/>
+<text x="48" y="60" font-size="35" font-weight="700">Pico 1</text>
+<text x="48" y="100" font-size="24">부품 면 · USB가 위쪽</text>
+<text x="632" y="60" font-size="34" font-weight="700">가변저항 10 kΩ</text>
+<text x="632" y="100" font-size="24">3386P · 회로 기호</text>
+<rect x="48" y="136" width="168" height="438" rx="16" fill="#DAEDE2" stroke="#6C8978" stroke-width="3"/>
+<rect x="104" y="120" width="56" height="40" rx="7" fill="#7B8B9C"/>
+<rect x="105" y="314" width="56" height="56" rx="6" fill="#547465"/>
+<circle cx="99" cy="173" r="7" fill="#315DAB"/>
+<text x="91" y="208" font-size="19" font-weight="700">LED</text>
+<circle cx="64" cy="161" r="5" fill="#648071"/><circle cx="200" cy="161" r="5" fill="#648071"/>
+<circle cx="64" cy="181" r="5" fill="#648071"/><circle cx="200" cy="181" r="5" fill="#648071"/>
+<circle cx="64" cy="201" r="5" fill="#648071"/><circle cx="200" cy="201" r="5" fill="#648071"/>
+<circle cx="64" cy="221" r="5" fill="#648071"/><circle cx="200" cy="221" r="5" fill="#648071"/>
+<circle cx="64" cy="241" r="5" fill="#648071"/><circle cx="200" cy="241" r="5" fill="#648071"/>
+<circle cx="64" cy="261" r="5" fill="#648071"/><circle cx="200" cy="261" r="5" fill="#648071"/>
+<circle cx="64" cy="281" r="5" fill="#648071"/><circle cx="200" cy="281" r="5" fill="#648071"/>
+<circle cx="64" cy="301" r="5" fill="#648071"/><circle cx="200" cy="301" r="5" fill="#648071"/>
+<circle cx="64" cy="321" r="5" fill="#648071"/><circle cx="200" cy="321" r="5" fill="#648071"/>
+<circle cx="64" cy="341" r="5" fill="#648071"/><circle cx="200" cy="341" r="5" fill="#648071"/>
+<circle cx="64" cy="361" r="5" fill="#648071"/><circle cx="200" cy="361" r="5" fill="#648071"/>
+<circle cx="64" cy="381" r="5" fill="#648071"/><circle cx="200" cy="381" r="5" fill="#648071"/>
+<circle cx="64" cy="401" r="5" fill="#648071"/><circle cx="200" cy="401" r="5" fill="#648071"/>
+<circle cx="64" cy="421" r="5" fill="#648071"/><circle cx="200" cy="421" r="5" fill="#648071"/>
+<circle cx="64" cy="441" r="5" fill="#648071"/><circle cx="200" cy="441" r="5" fill="#648071"/>
+<circle cx="64" cy="461" r="5" fill="#648071"/><circle cx="200" cy="461" r="5" fill="#648071"/>
+<circle cx="64" cy="481" r="5" fill="#648071"/><circle cx="200" cy="481" r="5" fill="#648071"/>
+<circle cx="64" cy="501" r="5" fill="#648071"/><circle cx="200" cy="501" r="5" fill="#648071"/>
+<circle cx="64" cy="521" r="5" fill="#648071"/><circle cx="200" cy="521" r="5" fill="#648071"/>
+<circle cx="64" cy="541" r="5" fill="#648071"/><circle cx="200" cy="541" r="5" fill="#648071"/>
+<rect x="635" y="204" width="279" height="299" rx="18" fill="#fff" stroke="#BCCBED" stroke-width="2"/>
+<g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M200 241H875V342H850" stroke="#B73343"/>
+  <path d="M200 301H608V342H727" stroke="#26364B"/>
+  <path d="M200 341H483V448H788V369" stroke="#AD7800"/>
+  <path d="M727 342H738L747 330L759 354L771 330L783 354L795 330L807 354L819 330L831 354L841 342H850" stroke="#26364B" stroke-width="4"/>
+</g>
+<path d="M778 373L788 354L798 373Z" fill="#AD7800"/>
+<g stroke="#F5F8FF" stroke-width="2">
+  <circle cx="200" cy="241" r="8" fill="#B73343"/><circle cx="850" cy="342" r="8" fill="#B73343"/>
+  <circle cx="200" cy="301" r="8" fill="#26364B"/><circle cx="727" cy="342" r="8" fill="#26364B"/>
+  <circle cx="200" cy="341" r="8" fill="#AD7800"/><circle cx="788" cy="448" r="8" fill="#AD7800"/>
+</g>
+<g font-size="33" font-weight="700">
+  <text x="240" y="227">36 · 3V3(OUT)</text>
+  <text x="240" y="290">33 · AGND</text>
+  <text x="240" y="332">31 · GP26</text>
+  <text x="814" y="314">3번</text>
+  <text x="699" y="314">1번</text>
+  <text x="710" y="489">2 · 와이퍼</text>
+</g>
+<text x="240" y="532" font-size="25">내장 LED는 GP25로 제어</text>
+<text x="48" y="616" font-size="28" font-weight="700">신호 범위 0–3.3 V · 5 V 연결 금지</text>
+</svg></body></html>

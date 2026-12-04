@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED를 켜고 끄는 두 기준</title>
+<style>
+body { margin:0; background:#fff; }
+.canvas { display:block; width:min(100%,480px); height:auto; margin:auto; }
+text { font-family:"Malgun Gothic",sans-serif; fill:#132948; }
+</style>
+</head><body>
+<svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="480" height="440" viewBox="0 0 480 440" role="img" aria-labelledby="threshold-band-title threshold-band-desc">
+<title id="threshold-band-title">LED를 켜고 끄는 두 기준</title>
+<desc id="threshold-band-desc">36,000 이상에서 켜고 30,000 이하에서 끄며 그 사이에서는 이전 상태를 유지합니다.</desc>
+
+<rect width="480" height="440" rx="28" fill="#F1F6FF"/>
+<rect x="24" y="25" width="432" height="108" rx="16" fill="#315DAB"/>
+<rect x="24" y="150" width="432" height="140" rx="16" fill="#DFEAFF"/>
+<rect x="24" y="307" width="432" height="108" rx="16" fill="#FFFFFF" stroke="#BAC9E5" stroke-width="3"/>
+<text x="240" y="92" text-anchor="middle" font-size="42" font-weight="700" style="fill:white">≥ 36,000  켜짐</text>
+<text x="240" y="232" text-anchor="middle" font-size="43" font-weight="700">이전 상태 유지</text>
+<text x="240" y="376" text-anchor="middle" font-size="42" font-weight="700">≤ 30,000  꺼짐</text>
+</svg></body></html>

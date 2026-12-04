@@ -1,0 +1,2 @@
+별도 설치 없음
+Raspberry Pi Pico (RPI_PICO) MicroPython 기본 모듈: machine, time
