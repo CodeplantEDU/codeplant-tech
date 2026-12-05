@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>버튼을 뗐을 때와 눌렀을 때</title>
+<style>
+body { margin: 0; background: #DFEAFF; }
+.canvas { display: block; width: min(100%, 960px); height: auto; margin: auto; }
+text { font-family: "Malgun Gothic", sans-serif; fill: #182B49; }
+</style>
+<svg class="canvas" id="button-states" xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title description">
+  <title id="title">버튼을 뗐을 때와 눌렀을 때</title>
+  <desc id="description">두 회로 모두 Pico 내부 풀업으로 3.3 V에 연결됩니다. 버튼을 떼면 접점이 열려 GP14는 1입니다. 누르면 접점이 닫혀 GND로 경로가 이어지고 GP14는 0입니다.</desc>
+  <defs>
+    <g id="frame">
+      <rect x="18" y="18" width="450" height="584" rx="25" fill="#F5F8FF"/>
+      <rect x="41" y="129" width="403" height="247" rx="18" fill="#E4EEFF" stroke="#A9BFE5" stroke-width="2"/>
+      <text x="63" y="168" font-size="26" font-weight="700">Pico 내부</text>
+      <text x="230" y="209" font-size="31" font-weight="700">3.3 V</text>
+      <text x="232" y="264" font-size="29">풀업 저항</text>
+      <text x="246" y="346" font-size="32" font-weight="700">GP14</text>
+      <text x="273" y="440" font-size="29">버튼</text>
+      <text x="230" y="549" font-size="31" font-weight="700">GND</text>
+      <g fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M184 192V218l-12 9 24 13-24 13 24 13-24 13 12 8V316"/>
+        <path d="M184 316V401 M184 462V480 M184 507V525 M157 525h54l-27 24z"/>
+      </g>
+      <path d="M184 334H229" stroke="#315DAB" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="184" cy="334" r="8" fill="#315DAB"/>
+      <g fill="#F5F8FF" stroke="#26364B" stroke-width="5">
+        <circle cx="184" cy="401" r="7"/>
+        <circle cx="184" cy="462" r="7"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#frame"/>
+  <use href="#frame" x="474"/>
+  <g font-size="38" font-weight="700">
+    <text x="59" y="85">뗌</text>
+    <text x="533" y="85">누름</text>
+  </g>
+  <g font-size="46" font-weight="700" text-anchor="middle">
+    <rect x="349" y="42" width="85" height="64" rx="17" fill="#DCEAFF"/>
+    <text x="391" y="90">1</text>
+    <rect x="823" y="42" width="85" height="64" rx="17" fill="#DCEAFF"/>
+    <text x="865" y="90">0</text>
+  </g>
+  <path d="M184 455l36-47" fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M658 409v45 M184 480v27 M658 480v27" fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M647 300l11 12 11-12 M647 392l11 12 11-12 M647 487l11 12 11-12" fill="none" stroke="#315DAB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<svg class="canvas" id="ground-comparison" xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="compare-title compare-desc">
+  <title id="compare-title">누른 채로 GND 선 비교</title>
+  <desc id="compare-desc">누른 상태에서 GND 선이 연결되면 0입니다. 같은 상태에서 GND 선이 끊기면 풀업이 GP14를 3.3 V 쪽에 유지해 1을 읽습니다.</desc>
+  <defs>
+    <g id="comparison-frame">
+      <rect x="18" y="18" width="450" height="584" rx="25" fill="#F5F8FF"/>
+      <rect x="41" y="129" width="403" height="247" rx="18" fill="#E4EEFF" stroke="#A9BFE5" stroke-width="2"/>
+      <text x="63" y="168" font-size="26" font-weight="700">Pico 내부</text>
+      <text x="230" y="209" font-size="31" font-weight="700">3.3 V</text>
+      <text x="232" y="264" font-size="29">풀업 저항</text>
+      <text x="246" y="346" font-size="32" font-weight="700">GP14</text>
+      <text x="273" y="440" font-size="29">버튼</text>
+      <text x="230" y="549" font-size="31" font-weight="700">GND</text>
+      <g fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M184 192V218l-12 9 24 13-24 13 24 13-24 13 12 8V316"/>
+        <path d="M184 316V401 M184 462V480 M184 507V525 M157 525h54l-27 24z"/>
+      </g>
+      <path d="M184 334H229" stroke="#315DAB" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="184" cy="334" r="8" fill="#315DAB"/>
+      <g fill="#F5F8FF" stroke="#26364B" stroke-width="5">
+        <circle cx="184" cy="401" r="7"/>
+        <circle cx="184" cy="462" r="7"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#comparison-frame"/>
+  <use href="#comparison-frame" x="474"/>
+  <g font-size="38" font-weight="700">
+    <text x="59" y="85">GND 연결</text>
+    <text x="533" y="85">GND 선 뗌</text>
+  </g>
+  <g font-size="46" font-weight="700" text-anchor="middle">
+    <rect x="349" y="42" width="85" height="64" rx="17" fill="#DCEAFF"/>
+    <text x="391" y="90">0</text>
+    <rect x="823" y="42" width="85" height="64" rx="17" fill="#DCEAFF"/>
+    <text x="865" y="90">1</text>
+  </g>
+  <path d="M184 409v45 M658 409v45 M184 480v27" fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round"/>
+  <path d="M173 300l11 12 11-12 M173 392l11 12 11-12 M173 487l11 12 11-12" fill="none" stroke="#315DAB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M658 481l12 6m-23 13 11 6" fill="none" stroke="#9C4D17" stroke-width="5" stroke-linecap="round"/>
+  <text x="685" y="498" font-size="28" font-weight="700" style="fill:#9C4D17">선이 끊김</text>
+</svg>
+<svg class="canvas" id="button-symbol" xmlns="http://www.w3.org/2000/svg" width="480" height="430" viewBox="0 0 480 430" role="img" aria-labelledby="symbol-title">
+  <title id="symbol-title">상시 열림 2단자 푸시버튼 기호</title>
+  <rect width="480" height="430" rx="26" fill="#EAF2FF"/>
+  <g fill="none" stroke="#26364B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M69 246h99 M312 246h99 M155 174h170 M240 174v-54"/>
+    <circle cx="177" cy="246" r="13" fill="#EAF2FF"/>
+    <circle cx="303" cy="246" r="13" fill="#EAF2FF"/>
+  </g>
+  <text x="97" y="322" font-size="40" font-weight="700">A</text>
+  <text x="354" y="322" font-size="40" font-weight="700">B</text>
+</svg>
+</html>

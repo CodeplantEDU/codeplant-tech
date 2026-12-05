@@ -1,0 +1,2 @@
+Raspberry Pi Pico (RP2040)용 MicroPython
+내장 모듈 machine.Pin, time.sleep_ms · 별도 라이브러리 없음

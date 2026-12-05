@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pico와 푸시버튼의 두 선</title>
+<style>
+body { margin: 0; background: #DFEAFF; }
+.canvas { display: block; width: min(100%, 960px); height: auto; margin: auto; }
+text { font-family: "Malgun Gothic", sans-serif; fill: #182B49; }
+</style>
+<svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" role="img" aria-labelledby="title description">
+  <title id="title">Pico와 푸시버튼의 두 선</title>
+  <desc id="description">USB가 위로 향한 Pico 부품 면에서 왼쪽 아래 핀 18 GND는 버튼 B, 그 아래 핀 19 GP14는 버튼 A에 연결합니다. Pico 전원은 USB만 사용합니다.</desc>
+  <rect width="960" height="650" rx="26" fill="#F5F8FF"/>
+  <g font-size="42" font-weight="700">
+    <text x="49" y="77">푸시버튼</text>
+    <text x="715" y="77">Pico 1</text>
+  </g>
+  <g font-size="29">
+    <text x="49" y="120">2단자 · 누르면 닫힘</text>
+    <text x="700" y="120">부품 면</text>
+  </g>
+  <rect x="700" y="171" width="193" height="396" rx="18" fill="#DCEFE3" stroke="#668975" stroke-width="3"/>
+  <rect x="759" y="148" width="74" height="45" rx="6" fill="#748394" stroke="#445367" stroke-width="3"/>
+  <text x="797" y="230" text-anchor="middle" font-size="28" font-weight="700">USB ↑</text>
+  <rect x="762" y="285" width="68" height="67" rx="8" fill="#607D70"/>
+  <defs>
+    <g id="pin-row" fill="#738C7D">
+      <circle cx="718" cy="199" r="5.5"/>
+      <circle cx="718" cy="216" r="5.5"/>
+      <circle cx="718" cy="233" r="5.5"/>
+      <circle cx="718" cy="250" r="5.5"/>
+      <circle cx="718" cy="267" r="5.5"/>
+      <circle cx="718" cy="284" r="5.5"/>
+      <circle cx="718" cy="301" r="5.5"/>
+      <circle cx="718" cy="318" r="5.5"/>
+      <circle cx="718" cy="335" r="5.5"/>
+      <circle cx="718" cy="352" r="5.5"/>
+      <circle cx="718" cy="369" r="5.5"/>
+      <circle cx="718" cy="386" r="5.5"/>
+      <circle cx="718" cy="403" r="5.5"/>
+      <circle cx="718" cy="420" r="5.5"/>
+      <circle cx="718" cy="437" r="5.5"/>
+      <circle cx="718" cy="454" r="5.5"/>
+      <circle cx="718" cy="471" r="5.5"/>
+      <circle cx="718" cy="488" r="5.5"/>
+      <circle cx="718" cy="505" r="5.5"/>
+      <circle cx="718" cy="522" r="5.5"/>
+    </g>
+  </defs>
+  <use href="#pin-row"/>
+  <use href="#pin-row" x="157"/>
+  <g font-size="20">
+    <text x="735" y="208">1</text>
+    <text x="735" y="476">17</text>
+    <text x="735" y="494" font-weight="700">18</text>
+    <text x="735" y="511" font-weight="700">19</text>
+    <text x="735" y="529">20</text>
+  </g>
+  <rect x="49" y="385" width="210" height="157" rx="16" fill="white" stroke="#B6C7DF" stroke-width="3"/>
+  <path d="M259 450H640V488H718" fill="none" stroke="#26364B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M259 496H596V505H718" fill="none" stroke="#315DAB" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke="#26364B" stroke-width="6" stroke-linecap="round">
+    <path d="M259 450H145"/>
+    <path d="M145 493L168 464"/>
+    <path d="M145 493V496H259"/>
+  </g>
+  <g font-size="38" font-weight="700">
+    <text x="200" y="443">B</text>
+    <text x="200" y="530">A</text>
+    <text x="340" y="429">18번 · GND</text>
+    <text x="340" y="550" style="fill:#315DAB">19번 · GP14</text>
+  </g>
+  <circle cx="718" cy="488" r="8" fill="#26364B" stroke="#F5F8FF" stroke-width="2"/>
+  <circle cx="718" cy="505" r="8" fill="#315DAB" stroke="#F5F8FF" stroke-width="2"/>
+  <text x="49" y="607" font-size="36" font-weight="700">전원은 USB만 · GP14에 5 V 연결 금지</text>
+</svg>
+</html>

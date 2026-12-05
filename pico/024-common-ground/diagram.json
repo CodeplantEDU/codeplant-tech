@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "author": "CODEPLANT",
+  "editor": "codeplant",
+  "executableSimulation": false,
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "GND": 18,
+        "GP14": 19
+      },
+      "power": "USB only",
+      "input": "GP14 input / internal pull-up",
+      "source": "https://datasheets.raspberrypi.com/pico/Pico-R3-A4-Pinout.pdf"
+    },
+    {
+      "id": "button",
+      "type": "momentary-normally-open-switch",
+      "pins": [
+        "A",
+        "B"
+      ],
+      "terminalNames": "그림의 표기이며 제품 핀 번호가 아님"
+    }
+  ],
+  "connections": [
+    [
+      "pico:GP14",
+      "button:A",
+      "#315DAB",
+      []
+    ],
+    [
+      "pico:GND",
+      "button:B",
+      "#26364B",
+      []
+    ]
+  ]
+}
