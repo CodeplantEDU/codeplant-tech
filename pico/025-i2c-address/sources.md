@@ -8,8 +8,8 @@
 - [Adafruit BMP280 #2651](https://www.adafruit.com/product/2651) · 사용하는 센서 모듈
 - [Adafruit BMP280 핀 설명](https://learn.adafruit.com/adafruit-bmp280-barometric-pressure-plus-temperature-sensor-breakout/pinouts) · VIN/GND, SDI→SDA, SCK→SCL
 - [Adafruit BMP280 사용 안내](https://learn.adafruit.com/adafruit-bmp280-barometric-pressure-plus-temperature-sensor-breakout?view=all) · 모듈 기본 주소 `0x77`, I2C 회로
-- [Adafruit BMP280 PCB 설계](https://github.com/adafruit/Adafruit-BMP280-PCB) · STEMMA QT 보드의 I2C 풀업과 주소 설정
-- [Bosch BMP280 데이터시트](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf) · §5.2.1, SDO에 따른 7비트 주소 `0x76` 또는 `0x77`
+- [Adafruit BMP280 PCB 설계](https://github.com/adafruit/Adafruit-BMP280-Breakout-PCB) · STEMMA QT 보드의 I2C 풀업과 주소 설정
+- [Bosch BMP280 데이터시트](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf) · §5.2, 28쪽, SDO에 따른 7비트 주소 `0x76` 또는 `0x77`
 
 ## 표지 사진
 
