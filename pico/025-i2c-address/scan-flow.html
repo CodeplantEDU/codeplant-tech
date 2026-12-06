@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Pico의 I2C 주소 조회</title>
+  <style>
+    @font-face { font-family: Pretendard; src: url('/assets/Pretendard-Regular.ttf'); }
+    @font-face { font-family: Pretendard; src: url('/assets/Pretendard-Bold.ttf'); font-weight: 700; }
+    body { margin: 0; background: #DFEAFF; }
+    svg { display: block; }
+    text { font-family: Pretendard, "Malgun Gothic", sans-serif; fill: #182B49; }
+    .label { font-size: 40px; font-weight: 700; }
+    .caption { font-size: 40px; }
+    .address { font-family: Consolas, monospace; font-weight: 700; font-size: 50px; fill: #315DAB; }
+  </style>
+</head>
+<body>
+  <svg class="canvas" xmlns="http://www.w3.org/2000/svg" width="1200" height="620"
+       viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+    <title id="title">Pico의 I2C 주소 조회</title>
+    <desc id="desc">Pico가 SDA로 주소를 보내면 모듈이 같은 선으로 응답한다. SCL은 클록, 즉 통신 타이밍을 맞추는 선이다. 응답한 주소 0x77이 예시 목록에 남는다.</desc>
+    <defs>
+      <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0L12 6 0 12Z" fill="#315DAB"/>
+      </marker>
+    </defs>
+    <rect x="16" y="22" width="1168" height="572" rx="32" fill="#F6F9FF"/>
+    <rect x="52" y="163" width="242" height="182" rx="22" fill="#DFEAFF" stroke="#315DAB" stroke-width="3"/>
+    <rect x="906" y="163" width="242" height="182" rx="22" fill="#DFEAFF" stroke="#315DAB" stroke-width="3"/>
+    <g text-anchor="middle">
+      <text class="label" x="173" y="258">Pico</text>
+      <text class="label" x="1027" y="258">BMP280</text>
+      <text class="caption" x="600" y="171">SDA · 데이터</text>
+      <text class="caption" x="600" y="378">SCL · 클록</text>
+      <text class="caption" x="600" y="235">주소 전송</text>
+      <text class="caption" x="600" y="314">응답</text>
+    </g>
+    <path d="M326 219H488 M712 219H874 M874 298H688 M512 298H326"
+          stroke="#315DAB" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M294 328H906" stroke="#176F59" stroke-width="4" fill="none"/>
+    <rect x="223" y="442" width="754" height="103" rx="18" fill="#DFEAFF"/>
+    <text class="label" x="325" y="506">응답한 주소</text>
+    <text class="address" x="668" y="506">0x77</text>
+  </svg>
+</body>
+</html>

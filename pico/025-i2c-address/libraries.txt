@@ -1,0 +1,2 @@
+MicroPython built-in module: machine
+No external sensor driver required.
