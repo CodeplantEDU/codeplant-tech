@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "editor": "codeplant",
+  "author": "CODEPLANT",
+  "supply": "USB only",
+  "parts": [
+    {
+      "id": "pico",
+      "type": "board-functional-symbol",
+      "model": "Raspberry Pi Pico (RP2040)",
+      "physicalPins": {
+        "VBUS": 40,
+        "AGND": 33,
+        "GP26": 31,
+        "3V3(OUT)": 36
+      }
+    },
+    {
+      "id": "rtop",
+      "type": "resistor",
+      "ohms": 10000,
+      "tolerancePercent": 1
+    },
+    {
+      "id": "rbottom",
+      "type": "resistor",
+      "ohms": 15000,
+      "tolerancePercent": 1
+    },
+    {
+      "id": "node",
+      "type": "junction",
+      "label": "ADC 분압점"
+    }
+  ],
+  "connections": [
+    [
+      "pico:VBUS",
+      "rtop:1",
+      "#B82F42",
+      []
+    ],
+    [
+      "rtop:2",
+      "node:point",
+      "#9A6300",
+      []
+    ],
+    [
+      "node:point",
+      "rbottom:1",
+      "#9A6300",
+      []
+    ],
+    [
+      "node:point",
+      "pico:GP26",
+      "#9A6300",
+      []
+    ],
+    [
+      "rbottom:2",
+      "pico:AGND",
+      "#202B3C",
+      []
+    ]
+  ],
+  "unconnected": [
+    "pico:3V3(OUT)"
+  ]
+}

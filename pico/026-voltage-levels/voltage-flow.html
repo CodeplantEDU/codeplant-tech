@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8">
+<title>USB VBUS를 숫자로 읽는 흐름</title>
+<style>
+body{margin:0;background:#eff4ff}
+.canvas{width:960px;background:white}
+svg{display:block;width:100%;font-family:"Malgun Gothic",sans-serif}
+.label{font-size:31px;font-weight:700;fill:#315dab}
+.value{font-size:55px;font-weight:800;fill:#182b49}
+</style>
+<main class="canvas">
+<svg role="img" aria-labelledby="flow-title flow-desc" viewBox="0 0 960 418">
+<title id="flow-title">USB 전압을 분압해서 읽는 흐름</title>
+<desc id="flow-desc">약 5 볼트인 USB VBUS를 두 저항으로 약 3 볼트로 낮추고 Pico의 GP26을 통해 ADC 숫자로 읽습니다. 전압은 계산 예시입니다.</desc>
+<defs><marker id="flow-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12z" fill="#315dab"/></marker></defs>
+<rect width="960" height="418" rx="24" fill="#fff"/>
+<path d="M300 210H358M614 210H672" stroke="#315dab" stroke-width="5" marker-end="url(#flow-arrow)"/>
+<rect x="52" y="98" width="244" height="224" rx="24" fill="#eef4ff" stroke="#b5c9e9" stroke-width="3"/>
+<rect x="366" y="98" width="244" height="224" rx="24" fill="#e2edff" stroke="#b5c9e9" stroke-width="3"/>
+<rect x="680" y="98" width="228" height="224" rx="24" fill="#eef4ff" stroke="#b5c9e9" stroke-width="3"/>
+<g text-anchor="middle">
+<text class="label" x="174" y="180">USB VBUS</text><text class="value" x="174" y="254">5.0 V</text>
+<text class="label" x="488" y="180">저항 중간점</text><text class="value" x="488" y="254">3.0 V</text>
+<text class="label" x="794" y="180">GP26에서 읽기</text><text class="value" x="794" y="254">ADC</text>
+<text class="label" x="480" y="380">전압은 계산 예시</text>
+</g>
+</svg>
+</main></html>

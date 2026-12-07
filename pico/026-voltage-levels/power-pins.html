@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8">
+<title>Pico USB 전원과 3.3 V 출력</title>
+<style>
+body{margin:0;background:white}
+.canvas{width:460px;background:white}
+svg{display:block;width:100%;font-family:"Malgun Gothic",sans-serif}
+.pin{font-size:33px;font-weight:700;fill:#315dab}
+.value{font-size:72px;font-weight:800;fill:#182b49}
+</style>
+<main class="canvas">
+<svg role="img" aria-labelledby="power-title power-desc" viewBox="0 0 460 430">
+<title id="power-title">Pico의 두 전원 핀</title>
+<desc id="power-desc">40번 VBUS는 약 5 볼트 USB 전원입니다. 36번 3V3 OUT은 3.3 볼트 전원 출력입니다.</desc>
+<rect x="8" y="8" width="444" height="194" rx="24" fill="#eef4ff"/>
+<rect x="8" y="228" width="444" height="194" rx="24" fill="#eef4ff"/>
+<g text-anchor="middle">
+<text class="pin" x="230" y="74">40  VBUS</text>
+<text class="value" x="230" y="154">약 5 V</text>
+<text class="pin" x="230" y="294">36  3V3(OUT)</text>
+<text class="value" x="230" y="374">3.3 V</text>
+</g>
+</svg>
+</main></html>

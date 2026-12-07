@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>Pico USB VBUS 분압 배선도</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #eff4ff; color: #182b49; }
+  .canvas { width: 960px; background: white; }
+  svg { display: block; width: 100%; font: 600 32px "Malgun Gothic", sans-serif; }
+  .label { font-size: 34px; font-weight: 700; fill: #182b49 }
+  .caption { font-size: 28px; fill: #315dab }
+  .pin { fill: white; stroke: #182b49; stroke-width: 5 }
+  .part { fill: #fff; stroke: #182b49; stroke-width: 5 }
+</style>
+<main class="canvas">
+<svg viewBox="0 0 960 586" role="img" aria-labelledby="divider-title divider-desc">
+  <title id="divider-title">Pico USB VBUS 분압 배선도</title>
+  <desc id="divider-desc">VBUS 40번을 10킬로옴 저항에 연결합니다. 10킬로옴 저항과 15킬로옴 저항 사이의 분압점을 31번 GP26에 연결합니다. 15킬로옴 저항의 반대쪽은 33번 AGND에 연결합니다. 36번 3V3 OUT은 비워 둡니다.</desc>
+  <rect width="960" height="586" rx="24" fill="#fff"/>
+  <rect x="648" y="60" width="264" height="478" rx="22" fill="#eef4ff" stroke="#9ab6e3" stroke-width="3"/>
+  <text class="label" x="676" y="111">Pico 1</text>
+  <text class="caption" x="676" y="148">핀 기능도</text>
+  <path d="M648 186H318V228" fill="none" stroke="#b82f42" stroke-width="9"/>
+  <path d="M318 283V385M318 334H266V477H648" fill="none" stroke="#9a6300" stroke-width="9"/>
+  <path d="M318 440H474V381H648" fill="none" stroke="#202b3c" stroke-width="9"/>
+  <rect class="part" x="296" y="228" width="44" height="55" rx="4"/>
+  <rect class="part" x="296" y="385" width="44" height="55" rx="4"/>
+  <circle cx="318" cy="334" r="11" fill="#9a6300"/>
+  <circle class="pin" cx="648" cy="186" r="9"/>
+  <circle class="pin" cx="648" cy="283" r="9"/>
+  <circle class="pin" cx="648" cy="381" r="9"/>
+  <circle class="pin" cx="648" cy="477" r="9"/>
+  <text class="label" x="676" y="197">40 VBUS</text>
+  <text class="label" x="676" y="280">36 3V3(OUT)</text>
+  <text class="caption" x="676" y="320">연결 안 함</text>
+  <text class="label" x="676" y="392">33 AGND</text>
+  <text class="label" x="676" y="475">31 GP26</text>
+  <text class="caption" x="676" y="512">ADC0</text>
+  <text class="label" x="60" y="266">10 kΩ · 1%</text>
+  <text class="label" x="60" y="424">15 kΩ · 1%</text>
+  <text class="caption" x="60" y="343">분압점</text>
+  <text class="caption" x="60" y="110">USB 전원만 사용</text>
+</svg>
+</main>
+</html>
