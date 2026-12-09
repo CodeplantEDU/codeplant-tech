@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "CODEPLANT TECH",
+  "editor": "codeplant",
+  "parts": [
+    {
+      "id": "computer",
+      "type": "computer",
+      "model": "Thonny Shell을 실행하는 컴퓨터"
+    },
+    {
+      "id": "pico",
+      "type": "raspberry-pi-pico",
+      "model": "Raspberry Pi Pico 1 (RP2040)",
+      "physicalPins": {},
+      "onboardLed": "GP25"
+    }
+  ],
+  "connections": [],
+  "usbConnections": [
+    {
+      "from": "computer:USB",
+      "to": "pico:Micro USB",
+      "cable": "USB 데이터 케이블",
+      "carries": [
+        "power",
+        "data"
+      ]
+    }
+  ],
+  "supply": "컴퓨터 USB 포트",
+  "unconnected": [
+    "모든 외부 GPIO 헤더 핀"
+  ]
+}
